@@ -26,6 +26,9 @@ async def start_hendler(message: types.Message):
 async def help_hendler(message: types.Message):
     await message.answer("Salom nima yordam kerak")
 
+@dp.message(Command("phone"))
+async def phone_hendler(message: types.Message):
+    await message.answer("Bog'lanish uchun telefon raqam ")
 
 async def main():
     await dp.start_polling(bot)
